@@ -1,0 +1,8 @@
+# Sp3ctrarec0n recon output — never commit scan results
+recon_*/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
